@@ -60,7 +60,7 @@
 - Layout area increases with transistor count due to additional routing and devices.
 - All layouts were verified using DRC and LVS to ensure manufacturability and schematic-layout consistency.
 
-- SRAM-Topology/
+SRAM-Topology/
 ├── 6T_SRAM/
 │   ├── Schematic/
 │   ├── Layout/
