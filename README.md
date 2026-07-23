@@ -61,33 +61,6 @@
 - All layouts were verified using DRC and LVS to ensure manufacturability and schematic-layout consistency.
 
 
-SRAM-Topology/
-├── 6T_SRAM/
-│   ├── Schematic/
-│   ├── Layout/
-│   ├── DRC_LVS/
-│   └── Simulation/
-├── 7T_SRAM/
-│   ├── Schematic/
-│   ├── Layout/
-│   ├── DRC_LVS/
-│   └── Simulation/
-├── 8T_SRAM/
-│   ├── Schematic/
-│   ├── Layout/
-│   ├── DRC_LVS/
-│   └── Simulation/
-├── 9T_SRAM/
-│   ├── Schematic/
-│   ├── Layout/
-│   ├── DRC_LVS/
-│   └── Simulation/
-├── Butterfly_Curves/
-├── Layout_Area_Comparison/
-├── Images/
-├── Report/
-└── README.md
-
 ## Future Work
 - Extend comparison to 10T and 11T SRAM cells.
 - Perform post-layout parasitic extraction (PEX) simulations.
