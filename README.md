@@ -88,7 +88,6 @@ SRAM-Topology/
 ├── Report/
 └── README.md
 
-
 ## Future Work
 - Extend comparison to 10T and 11T SRAM cells.
 - Perform post-layout parasitic extraction (PEX) simulations.
