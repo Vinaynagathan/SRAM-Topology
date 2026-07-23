@@ -60,6 +60,7 @@
 - Layout area increases with transistor count due to additional routing and devices.
 - All layouts were verified using DRC and LVS to ensure manufacturability and schematic-layout consistency.
 
+
 SRAM-Topology/
 ├── 6T_SRAM/
 │   ├── Schematic/
@@ -86,6 +87,7 @@ SRAM-Topology/
 ├── Images/
 ├── Report/
 └── README.md
+
 
 ## Future Work
 - Extend comparison to 10T and 11T SRAM cells.
